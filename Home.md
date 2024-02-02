@@ -1,0 +1,36 @@
+## urlModificationRules
+
+URL modification rules in [regular expression](https://en.wikipedia.org/wiki/Regular_expression)
+
+| Variable    | Description                                   |
+| ----------- | --------------------------------------------- |
+| matchRegex  | regular expression for matching original URLs |
+| replaceWith | regular expression for replacement            |
+
+## selectorRules
+
+[Selector](https://developer.mozilla.org/en-US/docs/Web/API/Document_object_model/Locating_DOM_elements_using_selectors) rules for the DOM elements needs updating for search engine results
+
+| Variable                             | Description                                                  |
+| ------------------------------------ | ------------------------------------------------------------ |
+| selector                             | selector for DOM element                                     |
+| parentSelector                       | selector for parent of link element and text element         |
+| linkNodeSelector                     | selector for link element under the the element specified by `parentSelector` |
+| textNodeSelector                     | selector for text element under the the element specified by `parentSelector` |
+| updateChildText                      | flag for whether to update the inner text of the child element specified by `childSelector` |
+| childSelector                        | selector for child DOM element under the element specified by `selector` or `textNodeSelector` |
+| updateTextWithoutOverwrite           | flag for update the textnode without overwriting other nodes under the DOM element |
+| updateTextByOverwritecontainProtocol | flag for update the content by overwriting everything under the DOM elementflag for whether to contain protocol (e.g. https://) in the domain |
+| useTopLevelDomain                    | flag for whether to use the top-level domain when displaying URLs |
+| urlDisplayMethod                     | required, URL display method<br/>method 1: breadcrumb format<br/>method 2: full URL<br/>method 3: full URL without protocol |
+| multiElementsForUrlDisplay           | flag for whether the displayed URL is separated into multiple DOM elements |
+
+## searchEngines
+
+User-defined list of search engine domains
+
+| Variable                 | Description                                                  |
+| ------------------------ | ------------------------------------------------------------ |
+| hosts                    | search engine's domain                                       |
+| resultContainerSelectors | optional, set search result container DOM, to narrow down the range of dynamic observation |
+| attribute                | specify additional URL link attribute in &lt;a&gt; other than 'href' (e.g. 'data-target')<br/>no need to specify this if all the link attributes are 'href' |
