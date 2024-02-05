@@ -1,4 +1,4 @@
-### urlModificationRules
+# urlModificationRules
 
 URL modification rules in [regular expression](https://en.wikipedia.org/wiki/Regular_expression)
 
@@ -7,7 +7,7 @@ URL modification rules in [regular expression](https://en.wikipedia.org/wiki/Reg
 | matchRegex  | regular expression for matching original URLs |
 | replaceWith | regular expression for replacement            |
 
-### selectorRules
+# selectorRules
 
 [Selector](https://developer.mozilla.org/en-US/docs/Web/API/Document_object_model/Locating_DOM_elements_using_selectors) rules for the DOM elements needs updating for search engine results
 
@@ -25,7 +25,7 @@ URL modification rules in [regular expression](https://en.wikipedia.org/wiki/Reg
 | urlDisplayMethod                     | required, URL display method<br/>method 1: breadcrumb format<br/>method 2: full URL<br/>method 3: full URL without protocol |
 | multiElementsForUrlDisplay           | flag for whether the displayed URL is separated into multiple DOM elements<br/>method 1: URL parts are scattered into parallel elements<br/>method 2: URL parts are scattered into non-parallel elements<br/>method 3: same as method 2, but update elements without clearing their original contents |
 
-### searchEngines
+# searchEngines
 
 User-defined list of search engine domains
 
